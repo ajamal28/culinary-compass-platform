@@ -187,4 +187,4 @@ There is **no automatic unit conversion** in the current recipe API. Pantry subt
 - [Agent working agreement](AGENTS.md)
 - [Security policy](SECURITY.md)
 
-This is an independent learning and portfolio project. with current repository contents and a copy of file Source in GitHub mind.
+This is an independent learning and portfolio project.
